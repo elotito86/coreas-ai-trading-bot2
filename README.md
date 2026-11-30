@@ -1,0 +1,1 @@
+# coreas-ai-trading-bot2
